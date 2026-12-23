@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFBF5">
+  <title>주니파파 육아 꿀팁 | 초보 아빠가 정리한 실전 육아 꿀팁 모음</title>
+  <meta name="description" content="초보 아빠 주니파파가 정리한 실전 육아 꿀팁 모음. 신생아 목욕 핵심 정리부터 유튜브 채널·실사용 육아·IT 꿀템까지 한눈에.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="주니파파 육아 꿀팁">
+  <meta property="og:description" content="초보 아빠가 정리한 실전 육아 꿀팁 모음 — 신생아 목욕 핵심 정리 영상과 유튜브 채널 @주니파파_12">
+  <meta property="og:image" content="https://easyhoo0825-sudo.github.io/junipapa-tips/profile.png">
+  <meta property="og:url" content="https://easyhoo0825-sudo.github.io/junipapa-tips/">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="주니파파 육아 꿀팁">
+  <meta name="twitter:description" content="초보 아빠가 정리한 실전 육아 꿀팁 모음">
+  <meta name="twitter:image" content="https://easyhoo0825-sudo.github.io/junipapa-tips/profile.png">
+
+  <link rel="icon" type="image/png" href="profile.png">
+  <link rel="apple-touch-icon" href="profile.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #FFFBF5;
+      --card: #FFFFFF;
+      --amber: #C87A2E;
+      --amber-deep: #A8621E;
+      --brown: #4A3423;
+      --brown-soft: #7A6452;
+      --line: #F1E4D3;
+      --cream: #FDF3E4;
+      --shadow: 0 6px 20px rgba(74, 52, 35, 0.08);
+      --shadow-hover: 0 10px 28px rgba(74, 52, 35, 0.14);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    html, body { margin: 0; padding: 0; }
+
+    body {
+      font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+        "Malgun Gothic", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 50% -10%, #FFEFD8 0%, rgba(255, 239, 216, 0) 55%),
+        var(--bg);
+      color: var(--brown);
+      min-height: 100vh;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 460px;
+      margin: 0 auto;
+      padding: calc(28px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom));
+    }
+
+    /* ---------- 프로필 ---------- */
+    .profile {
+      text-align: center;
+      padding: 8px 0 26px;
+    }
+
+    .avatar-wrap {
+      position: relative;
+      width: 108px;
+      height: 108px;
+      margin: 0 auto 14px;
+    }
+
+    .avatar-wrap::before {
+      content: "";
+      position: absolute;
+      inset: -6px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #F3C58C, #C87A2E 55%, #E7A765);
+      opacity: 0.9;
+    }
+
+    .avatar {
+      position: relative;
+      width: 108px;
+      height: 108px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      border: 4px solid #FFFBF5;
+      background: #F9EFE2;
+      box-shadow: 0 4px 12px rgba(74, 52, 35, 0.12);
+    }
+
+    .title {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--brown);
+    }
+
+    .subtitle {
+      margin: 6px 0 0;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--brown-soft);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--amber-deep);
+      letter-spacing: 0.01em;
+    }
+
+    /* ---------- 카드 공통 ---------- */
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--card);
+      border-radius: 20px;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    a.card:active {
+      transform: scale(0.985);
+      box-shadow: var(--shadow);
+    }
+
+    @media (hover: hover) {
+      a.card:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-hover);
+      }
+    }
+
+    /* ---------- 대표 카드 ---------- */
+    .feature-card {
+      overflow: hidden;
+      border: 2px solid #EBC9A0;
+      box-shadow: 0 10px 26px rgba(200, 122, 46, 0.16);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #F6EADB;
+      overflow: hidden;
+    }
+
+    .thumb-wrap img.thumb {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thumb-wrap .play {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .thumb-wrap .play svg {
+      width: 26px;
+      height: 26px;
+      margin-left: 4px;
+      fill: #D93025;
+    }
+
+    .thumb-wrap .duration {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      padding: 3px 8px;
+      border-radius: 8px;
+      background: rgba(20, 14, 8, 0.78);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .feature-body {
+      padding: 16px 18px 18px;
+    }
+
+    .feature-kicker {
+      display: inline-block;
+      margin-bottom: 8px;
+      padding: 3px 9px;
+      border-radius: 7px;
+      background: #FBEBD7;
+      color: var(--amber-deep);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .feature-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+      color: var(--brown);
+    }
+
+    .feature-sub {
+      margin: 8px 0 0;
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.55;
+      color: var(--brown-soft);
+    }
+
+    .btn-primary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #D48A3C, #C87A2E);
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      box-shadow: 0 4px 12px rgba(200, 122, 46, 0.32);
+    }
+
+    /* ---------- 보조 버튼 ---------- */
+    .sub-button {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 15px 16px;
+    }
+
+    .icon-circle {
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: #FDEDE6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icon-circle svg { width: 24px; height: 24px; display: block; }
+
+    .sub-text { flex: 1; min-width: 0; }
+
+    .sub-title {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--brown);
+    }
+
+    .sub-desc {
+      margin: 3px 0 0;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--brown-soft);
+    }
+
+    .chevron {
+      flex: 0 0 auto;
+      color: #C2A98F;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    /* ---------- 하단 구분선 + 작은 링크 ---------- */
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 22px 4px 14px;
+      color: #C8B49C;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    .small-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px dashed #E3D2BC;
+      text-decoration: none;
+      color: var(--brown-soft);
+      font-size: 12.5px;
+      font-weight: 500;
+      text-align: center;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .small-link:active { background: #F7ECDD; }
+
+    @media (hover: hover) {
+      .small-link:hover { background: #F9F0E4; color: var(--brown); }
+    }
+
+    /* ---------- 푸터 ---------- */
+    footer {
+      margin-top: 26px;
+      padding: 0 6px;
+      text-align: center;
+      font-size: 11.5px;
+      line-height: 1.65;
+      color: #A08B77;
+      word-break: keep-all;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+
+    <!-- 프로필 -->
+    <header class="profile">
+      <div class="avatar-wrap">
+        <img class="avatar" src="profile.png" alt="주니파파 프로필 로고 — 아빠 곰과 아기 곰" width="108" height="108">
+      </div>
+      <h1 class="title">주니파파 육아 꿀팁</h1>
+      <p class="subtitle">초보 아빠가 정리한 실전 육아 꿀팁 모음</p>
+      <div class="badge">@juni._papa · @주니파파_12</div>
+    </header>
+
+    <!-- 메인 링크 -->
+    <section class="stack" aria-label="주요 링크">
+
+      <!-- 대표 카드 -->
+      <a class="card feature-card" href="https://youtu.be/B_PXafGjn54" target="_blank" rel="noopener noreferrer" aria-label="[육아 꿀팁] 신생아 목욕 핵심 정리 영상 보기 (3분 43초)">
+        <div class="thumb-wrap">
+          <img class="thumb"
+               src="https://i.ytimg.com/vi/B_PXafGjn54/hqdefault.jpg"
+               alt="신생아 목욕 핵심 정리 영상 썸네일"
+               loading="eager"
+               onerror="this.style.display='none'; this.parentElement.style.display='none';">
+          <div class="play" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+          <span class="duration">3:43</span>
+        </div>
+        <div class="feature-body">
+          <span class="feature-kicker">대표 영상</span>
+          <h2 class="feature-title">🛁 [육아 꿀팁] 신생아 목욕 핵심 정리</h2>
+          <p class="feature-sub">3:43 · 목욕 전 체크 6가지 → 9단계 순서 · 배꼽 관리 · 울 때 체크</p>
+          <span class="btn-primary">영상 보러 가기 →</span>
+        </div>
+      </a>
+
+      <!-- 유튜브 채널 버튼 -->
+      <a class="card sub-button" href="https://www.youtube.com/@주니파파_12" target="_blank" rel="noopener noreferrer">
+        <span class="icon-circle" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <rect x="1.5" y="4.5" width="21" height="15" rx="4.5" fill="#FF0000"/>
+            <path d="M10 8.6v6.8l5.8-3.4L10 8.6z" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="sub-text">
+          <span class="sub-title" style="display:block;">▶️ 주니파파 유튜브 채널</span>
+          <span class="sub-desc" style="display:block;">@주니파파_12 · 새 육아 꿀팁 계속 업데이트</span>
+        </span>
+        <span class="chevron" aria-hidden="true">›</span>
+      </a>
+
+    </section>
+
+    <!-- 하단 구분 링크 -->
+    <div class="divider">제품 모음</div>
+    <a class="small-link" href="https://litt.ly/junipapa" target="_blank" rel="noopener noreferrer">
+      🛒 실사용 육아·IT 꿀템 모음 보기 (litt.ly/junipapa)
+    </a>
+
+    <!-- 푸터 -->
+    <footer>
+      © 주니파파 · 영상은 참고용이며 아이 상태가 걱정될 때는 소아청소년과 전문의와 상담해 주세요.
+    </footer>
+
+  </main>
+</body>
+</html>
